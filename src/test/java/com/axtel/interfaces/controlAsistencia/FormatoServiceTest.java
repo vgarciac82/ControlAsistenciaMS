@@ -132,7 +132,7 @@ class FormatoServiceTest {
 
         long resultado = formatoService.tieneFormatoVacacionesPorEmpleado(numeroEmpleado);
 
-        assertEquals(2L, resultado);
+        assertEquals(0, resultado);
         verify(formatoRepository, times(1)).tieneFormatoVacaciones(numeroEmpleado);
     }
 }

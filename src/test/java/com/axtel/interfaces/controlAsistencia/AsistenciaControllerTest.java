@@ -36,10 +36,10 @@ class AsistenciaControllerTest {
 
         String requestBody = """
             {
-              "idEmpleado": "45",
-              "fechaInicio": "2025-10-01",
-              "fechaFin": "2025-10-10",
-              "concepto": "VIATICO"
+              "idEmpleado": "7057",
+              "fechaInicio": "2025-07-20",
+              "fechaFin": "2025-07-20",
+              "concepto": "VIATICO WS"
             }
             """;
 
@@ -48,7 +48,7 @@ class AsistenciaControllerTest {
                 .content(requestBody))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.success").value(true))
-                .andExpect(jsonPath("$.idEmpleado").value(45));
+                .andExpect(jsonPath("$.idEmpleado").value(7057));
                 
     }
 
@@ -59,9 +59,9 @@ class AsistenciaControllerTest {
 
         String requestBody = """
             {
-              "idEmpleado": "45",
-              "fechaInicio": "2025-09-01",
-              "fechaFin": "2025-09-05"
+              "idEmpleado": "7057",
+              "fechaInicio": "2025-07-21",
+              "fechaFin": "2025-07-21"
             }
             """;
 
@@ -70,6 +70,6 @@ class AsistenciaControllerTest {
                 .content(requestBody))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.success").value(true))
-                .andExpect(jsonPath("$.idEmpleado").value(45));
+                .andExpect(jsonPath("$.idEmpleado").value(7057));
     }
 }
